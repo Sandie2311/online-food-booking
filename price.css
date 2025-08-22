@@ -1,0 +1,138 @@
+.list-item span{
+    color: #67717c;
+}
+.price-box .list-box .list-item:last-child{
+    margin-bottom: 3.2rem;
+}
+
+.price-box{
+    background-color: #f3e4e4;
+    width: 75%;
+    padding: 4.8rem;
+    border-radius: 11px;
+   
+}
+
+.plan-desc{
+    text-align: center;
+    margin-bottom: 4.8rem;
+}
+.plan-con{
+    margin-bottom: 4.8rem;
+}
+.plan-con .price-box:first-child{
+    justify-self: end;
+    background-color: #fff;
+    border: 2px solid #f3e4e4;
+}
+.plan-con .price-box:last-child{
+    position: relative;
+    overflow: hidden;
+}
+.plan-con .price-box:last-child::after{
+    content: "Recommanded";
+    position: absolute;
+    font-size: 1.4rem;
+    text-transform: uppercase;
+    font-weight: bold;
+    top:6.5%;
+    right:-10%;
+    background-color: yellow;
+    padding: 0.8rem 3.2rem;
+    transform: rotate(45deg);
+    
+}
+.reco{
+    position: relative;
+    overflow: hidden;
+}
+.reco::after{
+    content: "Recommanded";
+    background-color: yellow;
+    position: absolute;
+    top:5%;
+    right: -6%;
+    font-size: 1.4rem;
+    padding: 0.8rem 1.6rem;
+    font-weight: 600;
+    transform: rotate(45deg);
+}
+
+.plan-name{
+    font-size: 1.8rem;
+    letter-spacing: 0.75;
+    color: #e03133;
+    font-weight: bolder;
+    text-transform: uppercase ;
+    margin-bottom: 0.8rem;
+}
+.plan-price{
+    font-size: 6.2rem;
+    color: #343a40;
+    font-weight: bolder;
+    margin-bottom: 0.8rem;
+    
+}
+.plan-price span{
+    margin-right: 0.6rem;
+    font-size: 4rem;
+}
+.plan-text{
+    color: #6c7885;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+.plan-btn a{
+    display: inline-block;
+}
+.plan-btn{
+    text-align: center;
+    margin-top: auto;
+}
+
+.grid-4-col{
+    grid-template-columns: repeat(4,1fr);
+    margin-bottom: 4.8rem;
+}
+.center-text{
+    display: block;
+    text-align: center;
+    grid-column: 1/-1;
+    font-size: 1.6rem;
+}
+.feature{
+    display: flex;
+    flex-direction: column;
+    gap:2.4rem;
+    border: 4px solid #f5e0e0;
+    padding: 1.2rem;
+    border-radius: 10px;
+    box-shadow: 1rem 1rem 3px  rgba(0,0,0,0.04);
+    margin-bottom: 3.6rem;
+}
+
+.feature-head{
+    font-size: 2.4rem;
+    
+}
+.feature-text{
+    font-size:1.4rem;
+    line-height:2;
+    letter-spacing: 1.2;
+    font-weight: 500;
+    color: #6c7885;
+}
+.feature-icon{
+    font-size: 3.2rem;
+    color: #e03133;
+}
+.icon-div{
+    height:4.8rem;
+    background-color: #fff5f5;
+    width:4.8rem;
+    border-radius:50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}

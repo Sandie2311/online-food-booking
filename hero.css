@@ -1,0 +1,117 @@
+* {
+  font-family: "Inter", sans-serif;
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+.headlink-last:focus,.btn-start:focus{
+  outline: none;
+  box-shadow: 0 0 0 0.8rem #e0313182;
+}
+
+html {
+  font-size: 62.5%;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 80%;
+  margin: 0px auto;
+  align-items: center;
+  gap: 4.8rem;
+  margin-top: 0;
+}
+
+.hero-image {
+  width: 100%;
+}
+.section-hero {
+  background-color: #fff5f5;
+  padding: 9.6rem 0;
+  padding-top:2.5rem ;
+  margin: 0 auto;
+  
+}
+
+.h-prime {
+  font-size: 5.2rem;
+  line-height: 1.05;
+  font-weight: 700;
+  color: #343a40;
+  letter-spacing: -0.5px;
+  margin-bottom: 3.2rem;
+}
+.hero-desc {
+  margin-bottom: 3.2rem;
+  font-size: 2.4rem;
+  line-height: 1.5;
+  color: #868e96;
+}
+.btn-start:link,
+.btn-start:visited {
+  text-decoration: none;
+  background-color: #e03131;
+  color: #fff;
+  border-radius: 1.5rem;
+  padding: 1.6rem 2.4rem;
+  font-size: 2rem;
+  transition: backgroung-color 1s;
+  justify-self: center;
+  align-self: center;
+}
+.btn-learn:link,
+.btn-learn:visited {
+  text-decoration: none;
+  color: #e03131;
+  background-color: #fff5f5;
+  border-radius: 1.4rem;
+  padding: 1.6rem 2.4rem;
+  font-size: 2.4rem;
+  transition: backgroung-color 1s;
+}
+.btn-learn:active,
+.btn-learn:hover {
+  background-color: #fff5f5;
+  box-shadow: inset  0px -2px 3px rgba(148, 144, 144, 0.482)
+}
+
+.hero-link {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 2.4rem;
+}
+.deliveried-meals {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.deliveried-image {
+  display: flex;
+  
+}
+.deliveried-image img{
+    height: 4.8rem;
+    width: 4.8rem;
+    border-radius: 50%;
+    margin-right:-1.2rem;
+    border: 2px solid #fff5f5;
+}
+.deliveried-text{
+    
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+.plus{
+    height: 4.8rem;
+    width: 4.8rem;
+    font-size: 1.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cr2{
+    color: #e03131;
+    font-weight: bold;
+}
+

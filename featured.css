@@ -1,0 +1,35 @@
+.featured {
+  padding: 4.8rem 0;
+  padding-bottom: 2rem;
+}
+.featured-h2 {
+  font-size: 1.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.75px;
+  text-align: center;
+  color:rgba(0, 0, 0, 0.7);
+  margin-bottom: 2.4rem;
+}
+.part{
+    display: flex;
+    gap: 1.6rem;
+    justify-content: space-around;
+    position: relative;
+    padding-bottom: 4.4rem;
+}
+
+.part::before{
+    content: '';
+    width: 17%;
+    height: 0.6rem;
+    border-radius: 20px;
+    background-color: rgba(0, 0, 0, 0.7);
+    position: absolute;
+    bottom: 0;
+}
+
+.part-img{
+    height: 3.2rem;
+    filter: brightness(0);
+    opacity: 70%;
+}

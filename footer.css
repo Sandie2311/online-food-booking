@@ -1,0 +1,46 @@
+.grid-5-col{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto 1fr;
+    column-gap: 1.6rem;
+    
+    
+}
+
+.row1{
+    font-size: 1.6rem;
+    
+    align-self: end;
+}
+
+.brand img{
+    width: 70%;
+}
+.footer-icon ion-icon{
+    font-size: 3.2rem;
+    margin-right: 1.8rem;
+    
+}
+.box1{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: 1.6rem;
+    
+}
+.box2{
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    gap: 1.2rem;
+    margin-top: 1.6rem;
+    justify-self: center;
+}
+.p-footer{
+    font-size: 1.4rem;
+    line-height: 1.4;
+    letter-spacing: 0.75px;
+}
+.rl{
+    justify-self: center;
+}

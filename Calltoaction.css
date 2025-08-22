@@ -1,0 +1,81 @@
+.cta * input:focus,.cta select:focus{
+    outline: none;
+    box-shadow: 0 0 0 0.8rem #f59a9ad3;
+  }
+
+.cta-con{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    background:linear-gradient(to right, #ff6b6b ,#fa5252);
+    border-radius: 1.1rem;
+    box-shadow: 0.5rem 0.5rem 0.8rem rgba(0,0,0,0.15);
+    margin-bottom: 9.8rem;
+    overflow: hidden;
+    color: black;
+}
+
+.cta-image-box{
+    background-image: linear-gradient(to right, #ff6b6b63 ,#fa52525b) ,url('img/eating.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.cta-text-box{
+    padding: 6.4rem 3.2rem 6.4rem 6.4rem;
+}
+
+.cta-text{
+    font-size: 1.8rem;
+    line-height: 1.8;
+    font-weight: 500;
+    margin-bottom: 3.2rem;
+}
+.cta-form{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 1.6rem;
+    row-gap: 2.4rem;
+}
+
+.cta-form label{
+    display: block;
+    font-size: 1.6rem;
+    margin-bottom: 1.2rem;
+    font-weight: 600;
+}
+.cta-form input,.cta-form select{
+    font-size: 1.6rem;
+    padding: 1.2rem;
+    width: 100%;
+    font-family: inherit;
+    border: none;
+    background-color: #fff5f5;
+    border-radius: 0.9rem;
+    box-shadow: 4px 4px 3.5px rgba(0,0,0,0.16);
+   
+}
+.cta-form input::placeholder{
+    color: #333;
+    
+}   
+
+.cta-form button{
+    border: none;
+    font-size: 1.6rem;
+    font-weight: 600;
+    border-radius: 0.9rem;
+    cursor: pointer;
+    font-family: inherit;
+    color: #fff;
+    background-color: #393131;
+    align-self: end;
+    padding: 1.2rem;
+    box-shadow: 4px 4px 3.5px rgba(0,0,0,0.16);
+    transition: background-color 0.5s;
+}
+
+.cta-form button:hover{
+    color: #393131;
+    background-color: #fff;
+    font-weight: bolder;
+}

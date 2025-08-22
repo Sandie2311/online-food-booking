@@ -1,0 +1,143 @@
+.grid-3-col{
+    grid-template-columns: repeat(3,1fr);
+    padding-bottom: 4rem;
+}
+.meal-img{
+    width: 100%;
+}
+.meal-title{
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: #343a40;
+    margin-bottom: 3.2rem;
+}
+.meal-list-box{
+    list-style: none;
+    display: flex;
+    gap: 2.4rem;
+    flex-direction: column;
+}
+.meal-list{
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1rem;
+    
+}
+.meal-list span{
+    color: #464e56;
+    font-size: 1.8rem;
+    font-weight: 500;
+    align-self: end;
+}
+.tag{
+    color: #000;
+    font-weight: bold;
+    padding: 0.4rem 0.8rem;
+    border-radius: 100px;
+    font-size: 1.2rem;
+}
+.tag-veg{
+    background-color: rgb(45, 199, 45);
+}
+.tag-vegan{
+    background-color: rgb(255, 255, 0);
+}
+.tag-paleo{
+    background-color: rgba(255, 0, 0, 0.553);
+}
+.meal-tags{
+    margin-bottom: 1rem;
+    display: flex;
+    gap: 1rem;
+}
+.meal-icon{
+    font-size: 2.4rem;
+    color: #e03131;
+}
+strong{
+    font-weight: 600;
+}
+.meal{
+    box-shadow: 0 24px 32px rgba(0,0,0,0.074);
+    border-radius: 11px;
+    overflow: hidden;
+    transition: all 0.4s;
+}
+.meal:hover{
+    transform: translateY(-2rem);
+}
+.meal-content{
+    padding: 3.2rem 4.8rem 4.8rem 4.8rem;
+}
+
+.diet{
+    align-self: center;
+}
+
+.diet-heading{
+    font-size: 3.2rem;
+    margin-bottom: 3.2rem;
+}
+.list-box{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    
+}
+.list-item{
+    font-size: 2.4rem;
+    font-weight: 600;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1rem;
+    color: #e03131;
+    
+}
+.list-item-text{
+    align-items: end;
+    color: #67717c;
+}
+
+.see-more{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 3.2rem;
+    
+}
+.see-more a{
+    font-size: 2rem;
+    margin-bottom: 4.8rem;
+    text-decoration: none;
+    font-weight: 600;
+    color:#5674ee;
+    position: relative;
+    
+}
+
+.see-more a::before{
+    content: '';
+    height: 0.6rem;
+    width: 60%;
+    background-color: #5674ee;
+    position: absolute;
+    top:2.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2rem;
+    transition: all 0.5s; 
+}
+.see-more a:hover::before{
+    width: 100%; 
+}
+.subheading::before{
+    content: '';
+    height: 0.4rem;
+    width: 35%;
+    background-color: #e03131;
+    position: absolute;
+    bottom: 0;
+    margin-top: 0.5rem;
+}
+
+
